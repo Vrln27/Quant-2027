@@ -1,9 +1,12 @@
-je tiendrai un journal quotidien qui aura un format simple. 
+Je tiendrai un journal à chaque séance, avec un format simple.
 
-exemple de mise en forme : 
+---
 
-### 2026-12-28
-Fait :
-Bloqué sur :
-Appris :
-Prochaine étape :
+### 2026-12-27
+**Fait :** j'ai rempli le premier README du projet.
+
+**Bloqué sur :** rien ne m'a vraiment bloqué.
+
+**Appris :** ce qu'est le momentum et comment importer des données financières avec Python.
+
+**Prochaine étape :** coder la stratégie. Je pense que ce sera l'étape la plus amusante.
